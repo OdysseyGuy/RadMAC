@@ -1,6 +1,6 @@
 # Tiny Tapeout project information
 project:
-  title:        "Interative MAC"      # Project title
+  title:        "RadMAC"      # Project title
   author:       "Rik Seth, Shlok, Shivansh, Aaryan, Shylashree"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
   description:  ""      # One line description of what your project does
