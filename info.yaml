@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title:        "RadMAC"
-  author:       "Rik Seth, Shlok, Shivansh, Aaryan, Shylashree"
+  author:       "Rik Seth, Shlok, Shivansh, Aaryan, Shylashree N, RV College of Engineering"
   discord:      ""
   description:  "8-bit iterative MAC with modulo-3 CED, checkpoint/rollback (3 retries) and hardware fault injection"
   language:     "Verilog"

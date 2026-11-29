@@ -1,6 +1,6 @@
 ## How it works
 
-RadMAC-1x1 is an 8-bit unsigned, iterative multiply-accumulate (MAC) unit. It multiplies two 8-bit operands and adds the product to a 16-bit initial accumulator value:
+RadMAC is an 8-bit unsigned, iterative multiply-accumulate (MAC) unit. It multiplies two 8-bit operands and adds the product to a 16-bit initial accumulator value:
 
 ```text
 RESULT = (ACC0 + A × B) mod 2^16
@@ -144,3 +144,9 @@ To demonstrate recovery, select Fault Injection mode (`MODE = 2'b10`), configure
 ## External hardware
 
 No external hardware such as a PMOD, sensor, memory device, or display is required by RadMAC itself. The design uses the standard Tiny Tapeout GPIO interface. A host microcontroller, FPGA, or other digital test controller may be used to send commands and read status/result bytes during a physical demonstration, but it is optional. The Cocotb regression requires only the Tiny Tapeout simulation environment.
+
+## Credits
+
+We gratefully acknowledge the Center of Excellence (CoE) in Integrated Circuits and Systems (ICAS) and the Department of Electronics and Communication Engineering (ECE) for providing the necessary resources and guidance.
+
+Special thanks to Dr. H V Ravish Aradhya (HoD - ECE), Dr. K R Usha Rani (Associate Dean - PG), Dr. K. S. Geetha (Vice Principal) and Dr. K. N. Subramanya (Principal) for their constant encouragement and support in facilitating this Tiny Tapeout SKY26C submission.
