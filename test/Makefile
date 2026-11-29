@@ -6,7 +6,13 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = project.v
+PROJECT_SOURCES = project.v \
+                  radmac_io_protocol.v \
+                  radmac_checkpoint.v \
+                  radmac_mac.v \
+                  radmac_mod3_ced.v \
+                  radmac_fault_injector.v \
+                  radmac_recovery_fsm.v
 
 ifneq ($(GATES),yes)
 

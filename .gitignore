@@ -11,6 +11,7 @@ test/sim_build
 test/__pycache__/
 test/results.xml
 test/gate_level_netlist.v
+out.log
 
 # Tiny Tapeout local tools and build outputs
 /tt
