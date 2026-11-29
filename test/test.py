@@ -104,7 +104,7 @@ async def tick(dut, cycles=1):
     """Advance whole rising edges and allow nonblocking assignments to settle."""
     for _ in range(cycles):
         await RisingEdge(dut.clk)
-        await Timer(1, unit="ns")
+        await Timer(5, unit="ns")
 
 
 async def setup_dut(dut):
